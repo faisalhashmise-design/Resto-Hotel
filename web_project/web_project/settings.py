@@ -80,7 +80,7 @@ DATABASES = {
         "ENGINE": "django.db.backends.mysql",
         "NAME": "mydatabase",
         "USER": "Hashmi Faisal",
-        "PASSWORD": 'Syed@313',
+        "PASSWORD": 'Brocode.123',
         "HOST": "localhost",  # or an IP/hostname if remote
         "PORT": "3306",
         "OPTIONS": {
